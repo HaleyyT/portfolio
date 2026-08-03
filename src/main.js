@@ -120,10 +120,11 @@ const resumeData = {
       tech: ["React", "Vite", "Recharts", "local JSON data", "dashboard design"],
       github: "https://github.com/HaleyyT/FloodGuard",
       proof:
-        "Built a Parramatta-focused flood-awareness prototype that combines local weather observations, rainfall trends, river-context signals, and action-oriented panels.",
+        "Built a Parramatta-focused flood-awareness prototype that combines local weather observations, rainfall trends, river-context signals, and action-oriented panels. The project was awarded runner-up for the Best Undergraduate Senior Project Award.",
       details: [
         "The project shows product thinking around explainable dashboard panels and local risk context.",
-        "It is a useful frontend/data-visualisation complement to her backend, systems, and AI work."
+        "It is a useful frontend/data-visualisation complement to her backend, systems, and AI work.",
+        "Its runner-up Best Undergraduate Senior Project Award recognises the clarity of the product concept and technical presentation."
       ]
     },
     {
