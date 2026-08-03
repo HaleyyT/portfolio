@@ -381,6 +381,35 @@ h3 {
   line-height: 1.25;
 }
 
+.signal span.award-title {
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(254, 229, 138, 0.22);
+}
+
+.signal span.award-star {
+  display: inline-block;
+  margin: 0 0 0 5px;
+  color: #dffff4;
+  font-size: 1.17em;
+  line-height: 1;
+  text-shadow: 0 0 10px rgba(223, 255, 244, 1), 0 0 24px rgba(157, 245, 213, 0.78), 0 0 38px rgba(157, 245, 213, 0.28);
+  transform: translateY(-0.08em);
+  animation: awardStarShine 2.4s ease-in-out infinite;
+}
+
+@keyframes awardStarShine {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: translateY(-0.08em) scale(0.92) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateY(-0.08em) scale(1.08) rotate(8deg);
+  }
+}
+
 .signal p,
 .project-card p,
 .skills-grid p,
@@ -859,12 +888,32 @@ footer p {
 
 .achievement-banner {
   margin: 22px 0;
-  border: 1px solid rgba(254, 229, 138, 0.34);
+  position: relative;
+  isolation: isolate;
+  border: 1px solid rgba(157, 245, 213, 0.34);
   border-radius: 8px;
   padding: 16px;
-  background: rgba(254, 229, 138, 0.12);
-  color: #fff6c9;
+  background: linear-gradient(100deg, rgba(157, 245, 213, 0.14), rgba(157, 220, 255, 0.06));
+  color: #e9fff8;
   font-weight: 850;
+  text-shadow: 0 0 18px rgba(157, 245, 213, 0.28);
+  box-shadow: 0 0 26px rgba(157, 245, 213, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.achievement-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(circle at 0% 50%, rgba(157, 245, 213, 0.16), transparent 48%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.award-highlight {
+  color: #dffff4 !important;
+  text-shadow: 0 0 14px rgba(157, 245, 213, 0.32);
 }
 
 .case-grid {
