@@ -57,6 +57,32 @@ const resumeData = {
   },
   projects: [
     {
+      title: "PanSegAI",
+      aliases: ["pansegai", "panseg ai", "pancreas segmentation", "medical imaging", "computer vision capstone"],
+      area: "Medical imaging / machine learning",
+      mark: "97/100 High Distinction capstone",
+      tech: ["Python", "nnU-Net", "NIfTI", "GitHub", "Jira"],
+      proof: "Led data cleaning, preprocessing, data controls and splitting, internal and external evaluation, and model improvements for pancreas segmentation software in an eight-person client capstone.",
+      details: [
+        "Haley also integrated local prediction and reporting with a teammate.",
+        "Evaluation on 56 held-out CT cases and 76 held-out MRI cases showed Dice scores 5.7 and 51.7 percentage points higher, respectively, than TotalSegmentator.",
+        "Video demo: https://youtu.be/8K40IvuLGKo"
+      ]
+    },
+    {
+      title: "SignalWord",
+      aliases: ["signalword", "signal word", "voice triggered alerts", "trusted contact alerts", "safety alerts"],
+      area: "iOS / backend / safety",
+      tech: ["Swift", "SwiftUI", "TypeScript", "Deno", "PostgreSQL", "Supabase", "React"],
+      proof: "Independently built a voice-triggered alert system for up to three consenting trusted contacts, including the iPhone app, backend APIs, and React viewer.",
+      details: [
+        "Apple Vocal Shortcuts triggers the alert; contacts can view alerts through a private link.",
+        "Idempotency, a transactional outbox, and worker leases support retry-safe processing, with concurrency tests for dispatch, cancellation, and consent withdrawal.",
+        "PostgreSQL row-level security and revocable links restrict location access; 22 pgTAP suites check access control and alert lifecycles.",
+        "SignalWord is a trusted-contact communication tool, not an emergency-dispatch service, and cannot guarantee delivery or assistance."
+      ]
+    },
+    {
       title: "Concurrent Multi-Client State Synchronisation Editor",
       aliases: ["text editor", "markdown editor", "collaborative editor", "state synchronisation", "state synchronization"],
       area: "Systems / backend",
